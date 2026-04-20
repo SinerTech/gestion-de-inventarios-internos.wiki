@@ -8,6 +8,3 @@
 - Lucas Guillermo Gomez Ponce - @LucasGomezPonce
 - Ariel Nicolás Romano - @NicoRomano09
 
-## Novedades
-"""
-"""
