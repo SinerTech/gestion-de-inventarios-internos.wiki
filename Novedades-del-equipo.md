@@ -16,7 +16,7 @@
 
 * Para implementar correctamente esta metodología de trabajo, el equipo utilizó la herramienta **Trello** mediante **tableros** organizados bajo la **metodología Scrum**, permitiendo gestionar tareas, asignar responsabilidades y realizar un seguimiento del avance del proyecto de manera estructurada y colaborativa.
 
-## Novedades del Equipo ev4
+## Novedades del Equipo: Ev4 - Proyecto Angular
 
 Actualmente, el equipo continúa trabajando bajo metodologías ágiles de desarrollo, utilizando tableros de trabajo colaborativo para organizar, visualizar y realizar el seguimiento de las tareas. Se mantiene la aplicación de Scrum sobre un esquema de Kanban, permitiendo combinar la planificación y organización propia de Scrum con la gestión visual y el seguimiento continuo de las actividades mediante el tablero de trabajo.
 
