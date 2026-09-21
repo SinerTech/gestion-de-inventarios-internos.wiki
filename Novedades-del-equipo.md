@@ -28,6 +28,12 @@ La adaptación al proyecto de Prácticas Profesionalizantes se plantea para una 
 
 Esta decisión busca evitar retrabajo y aprovechar el avance ya alcanzado por el equipo, considerando que el sistema actual se encuentra bien encaminado y que resulta más conveniente completar primero las funcionalidades previstas para luego realizar las adaptaciones necesarias al enfoque específico de Prácticas Profesionalizantes. De esta manera, se espera poder reutilizar gran parte de los módulos funcionales existentes y concentrar los esfuerzos finales en su adecuación al nuevo contexto, en lugar de interrumpir el desarrollo actual para realizar una migración anticipada.
 
+## Novedades del Equipo: Ev5 - Frontend Dinámico con Angular
+
+Se informa que hay 4 commits que utilizan feature en lugar de feat en el comentario. Se mantendrá la nomenclatura correcta (feat) en los próximos commits. Se tomó la decisión de no realizar un release en esta instancia, ya que los cambios ya se encontraban mergeados y se buscó evitar riesgos de conflictos o inconvenientes en el proyecto.
+
+Por esta vez, el mock de json-server utiliza IDs genéricas y su tipo de dato string. Posteriormente serán ajustadas para mantener consistencia con el modelo relacional y utilizar el tipo de dato number.
+
 ## Integrantes
 
 - Franco Abel Quispe - @francoquispe33
